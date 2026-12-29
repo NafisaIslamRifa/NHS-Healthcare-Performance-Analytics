@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.pgpass
+.vscode/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+~$*
